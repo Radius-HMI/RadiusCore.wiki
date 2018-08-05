@@ -1,4 +1,4 @@
-Radius Layers
+# Radius Layers
 Everything in Radius operates through these layers. For example, a lifecycle of a web page accessing an RTU would operate as such:
 1.	A user or device sitting on the HMI layer communicates to the API on the Interface Layer requesting a set point change.
 2.	The Interface Layer writes the request to the Data Layer
