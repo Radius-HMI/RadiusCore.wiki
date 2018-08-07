@@ -1,8 +1,8 @@
 **Table of Contents**
 * [Home (Introduction)](https://github.com/Radius-HMI/RadiusCore/wiki#introduction)
+* [Layers](https://github.com/Radius-HMI/RadiusCore/wiki/Layers#radius-layers)
 * [Components](https://github.com/Radius-HMI/RadiusCore/wiki/Components#components)
 * [Containers](https://github.com/Radius-HMI/RadiusCore/wiki/Containers#containers)
-* [Layers](https://github.com/Radius-HMI/RadiusCore/wiki/Layers#radius-layers)
 
 
 # Introduction
